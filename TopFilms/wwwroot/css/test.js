@@ -13,5 +13,7 @@
 
     const data = "test";
 
+    const newData = "test2";
+
     const check2 = false;
 }
