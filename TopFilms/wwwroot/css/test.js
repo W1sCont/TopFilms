@@ -12,4 +12,6 @@
     const chek = true;
 
     const data = "test";
+
+    const newData = "test2";
 }
