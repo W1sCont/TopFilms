@@ -9,5 +9,7 @@
     const val8 = 14;
     const val9 = 141;
 
+    const chek = true;
+
     const data = "test";
 }
