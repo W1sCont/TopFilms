@@ -5,4 +5,5 @@
     const val4 = 13;
     const val5 = 15;
     const val6 = 1;
+    const val7 = 111;
 }
