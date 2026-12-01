@@ -2,4 +2,5 @@
     const val1 = 10;
     const val2 = 11;
     const val3 = 13;
+    const val4 = 13;
 }
