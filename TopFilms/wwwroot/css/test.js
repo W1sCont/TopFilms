@@ -8,4 +8,6 @@
     const val7 = 111;
     const val8 = 14;
     const val9 = 141;
+
+    const chek = true;
 }
